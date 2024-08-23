@@ -1,0 +1,5 @@
+﻿username_75_Nhat,password_75_Nhat,ExpectedResult_75_Nhat
+admin,123,true
+user1,111,true
+admin,000,false
+user,111,false

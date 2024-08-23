@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\KTPM_BaoCao\\JsonServer\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\SupplierManagermentTest_75_Nhat.csproj|e:\\ktpm_baocao\\ktpm_nunit_75_nhat\\coffeemanagement\\coffeemanagementtest_75_nhat\\suppliertest_75_nhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\SupplierManagermentTest_75_Nhat.csproj|solutionrelative:coffeemanagementtest_75_nhat\\suppliertest_75_nhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\SupplierManagermentTest_75_Nhat.csproj|e:\\ktpm_baocao\\ktpm_nunit_75_nhat\\coffeemanagement\\coffeemanagementtest_75_nhat\\logintest_75_nhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\SupplierManagermentTest_75_Nhat.csproj|solutionrelative:coffeemanagementtest_75_nhat\\logintest_75_nhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\SupplierManagermentTest_75_Nhat.csproj|e:\\ktpm_baocao\\ktpm_nunit_75_nhat\\coffeemanagement\\coffeemanagementtest_75_nhat\\datatest_75_nhat\\testdata_75_nhat.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\SupplierManagermentTest_75_Nhat.csproj|solutionrelative:coffeemanagementtest_75_nhat\\datatest_75_nhat\\testdata_75_nhat.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\packages\\EPPlus.7.7.1\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\EPPlus.7.7.1\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\CoffeeManagementTest_75_Nhat.csproj|E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\coffeemanagementtest_75_nhat\\suppliertest_75_nhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CFF5E64-7CB0-4D64-8FD7-9DC18A96DDBA}|CoffeeManagementTest_75_Nhat\\CoffeeManagementTest_75_Nhat.csproj|solutionrelative:coffeemanagementtest_75_nhat\\suppliertest_75_nhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C746B6-128F-46FA-B695-C0BE3255420F}|BusinessLayer\\BusinessLayer.csproj|E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\businesslayer\\supplierbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C746B6-128F-46FA-B695-C0BE3255420F}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\supplierbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDF4274-CEF8-463D-A7B8-AEB19D4A5FCC}|CoffeeManagement\\PresentationLayer.csproj|E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\coffeemanagement\\coffeeshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDDF4274-CEF8-463D-A7B8-AEB19D4A5FCC}|CoffeeManagement\\PresentationLayer.csproj|solutionrelative:coffeemanagement\\coffeeshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 386,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "package.json",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\JsonServer\\package.json",
+              "RelativeDocumentMoniker": "..\\..\\JsonServer\\package.json",
+              "ToolTip": "E:\\KTPM_BaoCao\\JsonServer\\package.json*",
+              "RelativeToolTip": "..\\..\\JsonServer\\package.json*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-22T22:14:09.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SupplierTest_75_Nhat.cs",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "RelativeDocumentMoniker": "CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "RelativeToolTip": "CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAswHgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T19:04:53.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginTest_75_Nhat.cs",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\LoginTest_75_Nhat.cs",
+              "RelativeDocumentMoniker": "CoffeeManagementTest_75_Nhat\\LoginTest_75_Nhat.cs",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\LoginTest_75_Nhat.cs",
+              "RelativeToolTip": "CoffeeManagementTest_75_Nhat\\LoginTest_75_Nhat.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAAAFEAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T17:54:15.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestData_75_Nhat.csv",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\DataTest_75_Nhat\\TestData_75_Nhat.csv",
+              "RelativeDocumentMoniker": "CoffeeManagementTest_75_Nhat\\DataTest_75_Nhat\\TestData_75_Nhat.csv",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\DataTest_75_Nhat\\TestData_75_Nhat.csv",
+              "RelativeToolTip": "CoffeeManagementTest_75_Nhat\\DataTest_75_Nhat\\TestData_75_Nhat.csv",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2025-04-22T19:16:02.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "readme.txt",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\packages\\EPPlus.7.7.1\\readme.txt",
+              "RelativeDocumentMoniker": "packages\\EPPlus.7.7.1\\readme.txt",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\packages\\EPPlus.7.7.1\\readme.txt",
+              "RelativeToolTip": "packages\\EPPlus.7.7.1\\readme.txt",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAACQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-04-22T19:30:30.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SupplierTest_75_Nhat.cs",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "RelativeDocumentMoniker": "CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "RelativeToolTip": "CoffeeManagementTest_75_Nhat\\SupplierTest_75_Nhat.cs",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAYwGEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T18:37:08.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SupplierBL.cs",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\BusinessLayer\\SupplierBL.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\SupplierBL.cs",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\BusinessLayer\\SupplierBL.cs",
+              "RelativeToolTip": "BusinessLayer\\SupplierBL.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAcwDgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T15:51:12.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CoffeeShop.cs [Design]",
+              "DocumentMoniker": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagement\\CoffeeShop.cs",
+              "RelativeDocumentMoniker": "CoffeeManagement\\CoffeeShop.cs",
+              "ToolTip": "E:\\KTPM_BaoCao\\KTPM_NUnit_75_Nhat\\CoffeeManagement\\CoffeeManagement\\CoffeeShop.cs [Design]",
+              "RelativeToolTip": "CoffeeManagement\\CoffeeShop.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:53:06.27Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 386,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

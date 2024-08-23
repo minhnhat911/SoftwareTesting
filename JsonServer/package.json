@@ -1,0 +1,19 @@
+{
+  "name": "jsonserver",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "corepack": "^0.31.0",
+    "i": "^0.3.7",
+    "json-server": "^1.0.0-beta.3",
+    "npm": "^10.9.2"
+  },
+  "scripts": {
+    "start": "json-server --watch sp_75_Nhat.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
+

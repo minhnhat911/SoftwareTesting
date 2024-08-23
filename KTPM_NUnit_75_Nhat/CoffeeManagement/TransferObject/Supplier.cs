@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TransferObject
+{
+    public class Supplier
+    {
+        public Supplier(string id, string name, string address)
+        {
+            this.Id = id;
+            this.Name = name;
+            this.Address = address;
+        }
+
+        public string Id { get; set; }
+        public string Name { get; set; }
+        public string Address { get; set; }
+
+
+    }
+}

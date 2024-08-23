@@ -1,0 +1,13 @@
+D:\CoffeeManagement\CoffeeManagement\bin\Debug\TransferObject.dll
+D:\CoffeeManagement\CoffeeManagement\bin\Debug\TransferObject.pdb
+D:\CoffeeManagement\TransferObject\obj\Debug\TransferObject.csproj.AssemblyReference.cache
+D:\CoffeeManagement\TransferObject\obj\Debug\TransferObject.csproj.CoreCompileInputs.cache
+D:\CoffeeManagement\TransferObject\obj\Debug\TransferObject.dll
+D:\CoffeeManagement\TransferObject\obj\Debug\TransferObject.pdb
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\CoffeeManagement\bin\Debug\TransferObject.dll
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\CoffeeManagement\bin\Debug\TransferObject.pdb
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\TransferObject\obj\Debug\TransferObject.csproj.AssemblyReference.cache
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\TransferObject\obj\Debug\TransferObject.csproj.CoreCompileInputs.cache
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\TransferObject\obj\Debug\TransferObject.dll
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\TransferObject\obj\Debug\TransferObject.pdb
+E:\KTPM_BaoCao\KTPM_NUnit_75_Nhat\CoffeeManagement\TransferObject\obj\Debug\Transfer.F5B4361A.Up2Date

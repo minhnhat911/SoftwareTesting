@@ -1,0 +1,118 @@
+{
+  "sp_75_Nhat": [
+    {
+      "name": "Ten moi",
+      "description": "Ram: 16GB",
+      "PRICE": 20000000,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "DELL XPS",
+      "description": "RAM: 8GB, SSD: 512GB, WIN10 64BIT",
+      "PRICE": 20000000,
+      "category_id": 3
+    },
+    {
+      "id": "3",
+      "name": "MacBook Air",
+      "description": "RAM: 8GB, SSD: 256GB, macOS",
+      "PRICE": 25000000,
+      "category_id": 2
+    },
+    {
+      "id": "4",
+      "name": "MacBook Pro",
+      "description": "RAM: 16GB, SSD: 512GB, macOS",
+      "PRICE": 35000000,
+      "category_id": 2
+    },
+    {
+      "id": "5",
+      "name": "HP Pavilion",
+      "description": "RAM: 8GB, HDD: 1TB, WIN11",
+      "PRICE": 12000000,
+      "category_id": 1
+    },
+    {
+      "id": "6",
+      "name": "Asus ZenBook",
+      "description": "RAM: 16GB, SSD: 512GB, WIN11",
+      "PRICE": 18000000,
+      "category_id": 1
+    },
+    {
+      "id": "7",
+      "name": "Acer Aspire",
+      "description": "RAM: 4GB, SSD: 128GB, WIN10",
+      "PRICE": 8000000,
+      "category_id": 3
+    },
+    {
+      "id": "8",
+      "name": "MSI GF63",
+      "description": "RAM: 8GB, SSD: 512GB, WIN11",
+      "PRICE": 22000000,
+      "category_id": 3
+    },
+    {
+      "id": "9",
+      "name": "Lenovo IdeaPad",
+      "description": "RAM: 8GB, HDD: 1TB, WIN10",
+      "PRICE": 10000000,
+      "category_id": 1
+    },
+    {
+      "id": "10",
+      "name": "Surface Laptop",
+      "description": "RAM: 16GB, SSD: 512GB, WIN11",
+      "PRICE": 30000000,
+      "category_id": 2
+    },
+    {
+      "id": "a4cd",
+      "name": "Redmi 13C",
+      "description": "RAM: 8GB, Androi11",
+      "PRICE": 3900000,
+      "category_id": 1
+    },
+    {
+      "id": "851f"
+    },
+    {
+      "id": "5f6b",
+      "name": "CosiLALA 13C",
+      "description": "RAM: 8GB, Androi11",
+      "PRICE": 3900000,
+      "category_id": 1
+    },
+    {
+      "id": "c202",
+      "name": "CosiLALA 13C",
+      "description": "RAM: 8GB, Androi11",
+      "PRICE": 3900000,
+      "category_id": 1
+    },
+    {
+      "id": "13e8",
+      "name": "Casilala 13C",
+      "description": "RAM: 8GB, Androi11",
+      "PRICE": 3900000,
+      "category_id": 1
+    },
+    {
+      "id": "1252",
+      "name": "Casilala 13C",
+      "description": "RAM: 8GB, Androi11",
+      "PRICE": 3900000,
+      "category_id": 1
+    },
+    {
+      "id": "4a98",
+      "name": "LAPTOP THONG MINH",
+      "description": "RAM: 8GB, Androi11",
+      "PRICE": 392200000,
+      "category_id": 1
+    }
+  ]
+}
